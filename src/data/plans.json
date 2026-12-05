@@ -48,7 +48,10 @@
       "tools": [
         { "name": "Merge PDF", "icon": "merge", "benefit": "Combine PDFs in the order you choose.", "tier": "free", "limit": "3 files at a time" },
         { "name": "Split & Extract", "icon": "split", "benefit": "Pull out pages or ranges into new PDFs.", "tier": "free" },
-        { "name": "Manage Pages", "icon": "rotate", "benefit": "Fix page order and orientation, or remove what you don't need. Rotate Pages, Reorder Pages and Delete Pages each do one of these jobs.", "tier": "free" },
+        { "name": "Manage Pages", "icon": "pages", "benefit": "Fix page order and orientation, or remove what you don't need, all on one screen.", "tier": "free" },
+        { "name": "Rotate Pages", "icon": "rotate", "benefit": "Turn pages left or right, one at a time or all together.", "tier": "free" },
+        { "name": "Delete Pages", "icon": "trash", "benefit": "Remove the pages you don't need and save a new copy.", "tier": "free" },
+        { "name": "Reorder Pages", "icon": "reorder", "benefit": "Put pages in a new order and save a new copy.", "tier": "free" },
         { "name": "Multi-Page Sheet", "icon": "grid", "benefit": "Fit 2, 4, 6, 9 or 16 pages onto each sheet.", "tier": "pro" }
       ]
     },
