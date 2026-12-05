@@ -650,6 +650,15 @@ p { margin: 0 0 1em; }
 .rd-box { font-style: normal; background: #0B1D2B; color: transparent; border-radius: 3px; padding: 0 6px; user-select: none; text-align: right; }
 .redact-demo figcaption { font-size: .88rem; color: var(--ink-soft); }
 
+/* Home: the two App Store preview videos, which carry their own phone frame and headings. */
+.video-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 340px)); justify-content: center; gap: clamp(20px, 4vw, 56px); }
+.video-card { margin: 0; display: grid; gap: 14px; align-content: start; }
+.video-card video { width: 100%; height: auto; aspect-ratio: 540 / 1170; display: block; border-radius: 22px; background: var(--teal-900); box-shadow: var(--shadow-lg); }
+.video-card figcaption { color: var(--ink-soft); font-size: .95rem; }
+.video-card figcaption strong { display: block; color: var(--ink); font-weight: 750; font-size: 1.05rem; margin-bottom: 2px; }
+.video-card figcaption span { color: var(--teal-700); font-weight: 700; font-size: .9rem; margin-left: 6px; }
+@media (max-width: 640px) { .video-grid { grid-template-columns: minmax(0, 340px); } }
+
 /* Scan tools: an illustrated fictional ID card (drawn, not a photo), front above back on one A4 page. */
 .idscan-demo { margin: 0; display: grid; justify-items: center; gap: 14px; }
 .idscan-sheet {
