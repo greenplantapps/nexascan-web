@@ -41,6 +41,12 @@ const aiTag = '<span class="tag tag-ai" title="Uses NexaScan\'s on-device AI">AI
 // plans.json; an unknown key is a build error, so a new tool can't ship without one.
 const iconPaths = {
   scan: '<path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3"/><path d="M4 12h16"/>',
+  idcard: '<rect x="2.5" y="5" width="19" height="14" rx="2"/><circle cx="8" cy="11" r="2"/><path d="M5 16c.6-1.6 1.7-2.3 3-2.3s2.4.7 3 2.3M14 10h4.5M14 13.5h3"/>',
+  licence: '<rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="M2.5 9h19"/><circle cx="7.5" cy="13.5" r="1.8"/><path d="M12 12.5h6M12 15.5h4"/>',
+  passport: '<rect x="5" y="2.5" width="14" height="19" rx="2"/><circle cx="12" cy="10" r="3.2"/><path d="M8.8 10h6.4M12 6.8c-1.2 1-1.2 5.4 0 6.4M12 6.8c1.2 1 1.2 5.4 0 6.4M9 17h6"/>',
+  bankcard: '<rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="M2.5 9.5h19"/><rect x="5.5" y="12.5" width="4" height="3" rx=".6"/><path d="M13 15h5"/>',
+  certificate: '<path d="M16 19H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6"/><path d="M7 7.5h10M7 11h6"/><circle cx="18" cy="15" r="2.6"/><path d="M16.6 17.3l-.6 4.2 2-1 2 1-.6-4.2"/>',
+  receipt: '<path d="M5 2.5h14v19l-2.3-1.6-2.4 1.6-2.3-1.6-2.3 1.6-2.4-1.6L5 21.5z"/><path d="M8.5 7.5h7M8.5 11h7M8.5 14.5h4"/>',
   image: '<rect x="3.5" y="4.5" width="17" height="15" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="M20.5 16l-5-5-8.5 8.5"/>',
   sign: '<path d="M3 17c3-1 4-6 6-6s0 5 2 5 2-3 4-3 2 2 3 2"/><path d="M3 21h18"/>',
   crop: '<path d="M6 2v14a2 2 0 0 0 2 2h14"/><path d="M18 22V8a2 2 0 0 0-2-2H2"/>',

@@ -1,7 +1,7 @@
 {
-  "$comment": "The one source for what NexaScan offers on Free and Pro. Checked against the app's code and product catalogue (config/PrivatePdfToolkit/product-catalog.json, catalogVersion 12) at app commit 3b305bd (main, ApplicationVersion 26) on 2026-11-19 (new since 2026-11-14: Smart Redact, Pro, AN03 D5; per-page brightness, contrast and colour sliders in Crop & Enhance; Remove Watermark on dark pages; iPad and Mac); earlier checks: a42fe5b / catalogVersion 10 / ApplicationVersion 20 on 2026-11-14, 178f39e / catalogVersion 7 / versionCode 11 on 2026-10-15, 1c4a9da / versionCode 10 on 2026-10-12, versionCode 8 with the installed app on 2026-10-08. Tool and group names are the ones on the app's All Tools screen. Change the app first, then this file. The Features and Pricing pages are generated from it. 'limit' is the Free limit; Pro lifts it (the app never promises 'unlimited'). A few per-run device limits apply to everyone, Pro included (the app's ToolPageLimits and RemovalLimits: Extract Text 10 pages, PDF to Images 20 (10 in its long-image format; the scanner's long image takes every page), Word 50, Remove Watermark / Handwriting 100 pages and 50 MB, with Check all pages up to 25 pages); the comparison rows and the Features details say so.",
-  "checked": "2026-11-19",
-  "appVersion": "1.0 (build 26)",
+  "$comment": "The one source for what NexaScan offers on Free and Pro. Checked against the app's code and product catalogue (config/PrivatePdfToolkit/product-catalog.json, catalogVersion 15) at app commit d48ef4e (main, ApplicationVersion 40) on 2026-12-05 (new since 2026-11-19: the Scan tools section, with the Smart Scanner's ID Cards scan types (General ID, ID Card, Driving Licence, Passport, Bank Card, Certificate) and Receipt, Pro, tried freely and asked for at Save As, owner decisions of 30 Nov 2026; Create retired, Image to PDF moved to Convert & Export; Smart Redact renamed Hide Personal Info; Free saves carry the 'Scanned with NexaScan' badge on PDFs and images, Pro saves clean (FEATURE_CLEAN_OUTPUT), monetization model Revision 13); earlier checks: 3b305bd / catalogVersion 12 / ApplicationVersion 26 on 2026-11-19 (new since 2026-11-14: Smart Redact, Pro, AN03 D5; per-page brightness, contrast and colour sliders in Crop & Enhance; Remove Watermark on dark pages; iPad and Mac), a42fe5b / catalogVersion 10 / ApplicationVersion 20 on 2026-11-14, 178f39e / catalogVersion 7 / versionCode 11 on 2026-10-15, 1c4a9da / versionCode 10 on 2026-10-12, versionCode 8 with the installed app on 2026-10-08. Tool and group names are the ones on the app's All Tools screen. Change the app first, then this file. The Features and Pricing pages are generated from it. 'limit' is the Free limit; Pro lifts it (the app never promises 'unlimited'). A few per-run device limits apply to everyone, Pro included (the app's ToolPageLimits and RemovalLimits: Extract Text 10 pages, PDF to Images 20 (10 in its long-image format; the scanner's long image takes every page), Word 50, Remove Watermark / Handwriting 100 pages and 50 MB, with Check all pages up to 25 pages); the comparison rows and the Features details say so.",
+  "checked": "2026-12-05",
+  "appVersion": "1.0 (build 40)",
   "pricing": {
     "$comment": "Prices come from the store at run time (Google Play on Android, the App Store on iPhone), not from the app. The same two plans are sold on both stores at the same UK prices (Google Play product nexascan_pro, base plans monthly and annual, offer new-customer-intro; App Store group NexaScan Pro, nexascan_pro_monthly and nexascan_pro_yearly, 175 countries), as set up on 2026-11-16. introMonthly is the first-month price for new monthly subscribers on both stores. Set confirmed to false to show only 'the store shows the price'.",
     "confirmed": true,
@@ -13,12 +13,18 @@
   },
   "groups": [
     {
-      "id": "create", "icon": "scan",
-      "name": "Create",
-      "summary": "Turn paper and photos into PDFs.",
+      "id": "scan-tools", "icon": "scan",
+      "name": "Scan tools",
+      "summary": "One tap opens the camera ready for the document in your hand.",
       "tools": [
         { "name": "Scan Document", "ai": true, "icon": "scan", "benefit": "Finds the page edges live and straightens every shot. Turn on Auto Capture and it takes the picture when the page is steady. It outlines TVs, monitors and picture frames too. Add photos or PDF pages, then save as a PDF or JPEG images.", "tier": "free", "limit": "10 pages per document" },
-        { "name": "Image to PDF", "icon": "image", "benefit": "Turn photos into one PDF, or one PDF per photo.", "tier": "free", "limit": "10 images at a time" }
+        { "name": "General ID", "icon": "idcard", "benefit": "Line up any card-sized document in the guide. It is saved whole, centred on an A4 page.", "tier": "pro" },
+        { "name": "ID Card", "icon": "idcard", "benefit": "Capture the front, then the back. Both sides are saved together on one A4 page, front above back.", "tier": "pro" },
+        { "name": "Driving Licence", "icon": "licence", "benefit": "Front and back of your licence, saved together on one A4 page, ready to send.", "tier": "pro" },
+        { "name": "Passport", "icon": "passport", "benefit": "The photo page lined up in a passport-shaped guide, saved centred on an A4 page.", "tier": "pro" },
+        { "name": "Bank Card", "icon": "bankcard", "benefit": "Both sides of a bank card on one A4 page.", "tier": "pro" },
+        { "name": "Certificate", "icon": "certificate", "benefit": "Edges found and straightened like a scan, then saved at the certificate's own shape, not squeezed onto A4.", "tier": "pro" },
+        { "name": "Receipt", "icon": "receipt", "benefit": "Each receipt saved on a page as wide as A4 and as long as the receipt. A very long one is split across pages. Collect several in one go.", "tier": "pro" }
       ]
     },
     {
@@ -62,9 +68,10 @@
       "name": "Convert & Export",
       "summary": "Get the file the next person needs.",
       "tools": [
+        { "name": "Image to PDF", "icon": "image", "benefit": "Turn photos into one PDF, or one PDF per photo.", "tier": "free", "limit": "10 images at a time" },
+        { "name": "PDF to Images", "icon": "images", "benefit": "One JPEG per page, or with Pro, one long image of up to 10 pages.", "tier": "free", "limit": "10 pages at a time" },
         { "name": "PDF / Image to Word", "ai": true, "icon": "word", "benefit": "Turn a PDF or a photo into a Word document.", "tier": "free", "limit": "50 pages at a time" },
         { "name": "PDF / Image to Excel", "ai": true, "icon": "sheet", "benefit": "Tables become sheets, with numbers and dates kept as values.", "tier": "free", "limit": "10 pages at a time" },
-        { "name": "PDF to Images", "icon": "images", "benefit": "One JPEG per page, or with Pro, one long image of up to 10 pages.", "tier": "free", "limit": "10 pages at a time" },
         { "name": "PDF / Image to Word Pro", "ai": true, "icon": "word", "benefit": "Word documents that follow the original page layout.", "tier": "pro" },
         { "name": "PDF / Image to Excel Pro", "ai": true, "icon": "sheet", "benefit": "Spreadsheets that keep complex tables and formatting.", "tier": "pro" }
       ]
@@ -76,7 +83,7 @@
       "tools": [
         { "name": "Compress PDF", "icon": "compress", "benefit": "Shrink a PDF for email. Pro adds stronger Balanced and Maximum levels.", "tier": "free", "limit": "files up to 50 MB" },
         { "name": "Password Protect", "icon": "lock", "benefit": "Save a password-protected copy with AES-256 encryption.", "tier": "pro" },
-        { "name": "Smart Redact", "ai": true, "icon": "redact", "benefit": "Anonymise personal details. Finds names, addresses, phone numbers, ID and account numbers and more in a PDF or photo for you to review, then hides them in a new copy with a box, a label or a pseudonym. Redacted pages are flattened, so hidden text can't be copied back out. Done on your phone.", "tier": "pro" }
+        { "name": "Hide Personal Info", "ai": true, "icon": "redact", "benefit": "Redact names, numbers and more. Finds names, addresses, phone numbers, ID and account numbers and more in a PDF or photo for you to review, then hides them in a new copy with a box, a label or a pseudonym. Redacted pages are flattened, so hidden text can't be copied back out. Done on your phone.", "tier": "pro" }
       ]
     }
   ],
@@ -87,6 +94,8 @@
   },
   "compare": [
     { "feature": "Document scanner with live page detection and Auto Capture", "free": "Up to 10 pages per document", "pro": "Up to 200 pages per scan" },
+    { "feature": "ID card, driving licence, passport, bank card and certificate scans, front and back on one page", "free": "Try every scan type; saving needs Pro", "pro": true },
+    { "feature": "Receipt scans, each on a page as long as the receipt", "free": "Try it; saving needs Pro", "pro": true },
     { "feature": "Import photos and PDF pages into a scan", "free": "10 at a time", "pro": "Free limit lifted" },
     { "feature": "Clean-up looks", "free": "Original, Light, Enhance, B&W, Grayscale", "pro": "7 more: Nexa Magic, Nexa Renew, No Shadow, No Watermark, No Handwriting, Eco and Invert" },
     { "feature": "Save as PDF or JPEG images", "free": true, "pro": true },
@@ -109,10 +118,12 @@
     { "feature": "Saved signature and initials, ready to reuse", "free": false, "pro": true },
     { "feature": "Remove Watermark and Remove Handwriting (also the scanner's No Watermark and No Handwriting tiles)", "free": false, "pro": true },
     { "feature": "Password protection (AES-256)", "free": false, "pro": true },
-    { "feature": "Smart Redact: find personal details for you to review, then hide them in a new copy", "free": false, "pro": true },
-    { "feature": "No NexaScan watermark, no ads, no account", "free": true, "pro": true }
+    { "feature": "Hide Personal Info: find personal details for you to review, then redact them in a new copy", "free": false, "pro": true },
+    { "feature": "Saved PDFs and images without the small \"Scanned with NexaScan\" badge", "free": false, "pro": true },
+    { "feature": "No ads, no account", "free": true, "pro": true }
   ],
   "proHighlights": [
+    "Scan tools for ID cards, driving licences, passports, bank cards, certificates and receipts",
     "Nexa Magic and Nexa Renew: folds and creases repaired, or a worn page rebuilt clean",
     "Seven more looks in all, including No Shadow, Eco and Invert",
     "Remove Watermark and Remove Handwriting, on one page or across up to 25 pages",
@@ -120,7 +131,8 @@
     "Searchable PDFs, select text on scanned pages, and save pages as one long image",
     "Word Pro and Excel Pro conversions that follow the original layout",
     "Edit PDF with shapes, form marks and a saved signature; watermarks, page numbers and multi-page sheets",
-    "Smart Redact: personal details found on your phone for you to review, then hidden in a new copy",
-    "Password protection with AES-256"
+    "Hide Personal Info: personal details found on your phone for you to review, then redacted in a new copy",
+    "Password protection with AES-256",
+    "Files saved clean, without the \"Scanned with NexaScan\" badge Free adds"
   ]
 }

@@ -14,7 +14,7 @@ Static HTML/CSS/JS, built by a small dependency-free Node script and deployed to
 | `/support/` | Support and contact |
 | `/privacy/` | Privacy policy (linked from the App Store and Google Play: keep this URL) |
 | `/terms/` | Terms of use |
-| `/smart-redact/` | Smart Redact landing page, for ads |
+| `/smart-redact/` | Hide Personal Info (formerly Smart Redact) landing page, for ads; the URL is kept for live ads |
 | `/get/` | Smart link to the right store, for ads and QR codes (noindex) |
 
 ## Ads
@@ -111,5 +111,6 @@ run the same checks without deploying. In the repository's **Settings › Pages*
 
 Every product, privacy and security claim on this site was checked against the app's source code (PDFToolKit;
 last full check 2026-10-15, app commit 178f39e, Google Play versionCode 11; tools rechecked 2026-11-19 at app commit
-3b305bd, build 26, adding Smart Redact and iPad and Mac; see `src/data/plans.json`; iPhone claims checked 2026-11-16 against app build 1.0 (21)). Before changing a claim, check it against the app. The privacy policy in particular
+3b305bd, build 26, adding Smart Redact and iPad and Mac, and 2026-12-05 at app commit d48ef4e, build 40, adding the Scan
+tools (ID cards, passports, receipts), the Hide Personal Info name and the Free "Scanned with NexaScan" badge; see `src/data/plans.json`; iPhone claims checked 2026-11-16 against app build 1.0 (21)). Before changing a claim, check it against the app. The privacy policy in particular
 must stay in step with the app's permissions, network calls, SDKs and billing.

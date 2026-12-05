@@ -650,7 +650,28 @@ p { margin: 0 0 1em; }
 .rd-box { font-style: normal; background: #0B1D2B; color: transparent; border-radius: 3px; padding: 0 6px; user-select: none; text-align: right; }
 .redact-demo figcaption { font-size: .88rem; color: var(--ink-soft); }
 
-/* Powerful tools: six flagship cards, Smart Redact first and highlighted. */
+/* Scan tools: an illustrated fictional ID card (drawn, not a photo), front above back on one A4 page. */
+.idscan-demo { margin: 0; display: grid; justify-items: center; gap: 14px; }
+.idscan-sheet {
+  width: min(100%, 330px); aspect-ratio: 210 / 297; padding: 11% 15%; background: #fff; border-radius: 6px;
+  box-shadow: var(--shadow-lg), 0 0 0 1px rgba(1, 31, 54, .08); transform: rotate(1.5deg);
+  display: flex; flex-direction: column; justify-content: center; gap: 9%;
+}
+.id-card { position: relative; aspect-ratio: 85.6 / 54; border-radius: 7px; overflow: hidden; box-shadow: 0 0 0 1px rgba(1, 31, 54, .12); }
+.id-front { background: linear-gradient(135deg, #E3F5F2, #C9ECE6); }
+.id-back { background: linear-gradient(135deg, #EEF4F8, #DCE8EF); }
+.id-title { position: absolute; left: 7%; top: 8%; font-size: .6rem; font-weight: 800; color: var(--teal-700); letter-spacing: .02em; }
+.id-photo { position: absolute; left: 7%; top: 28%; width: 25%; height: 58%; border-radius: 4px; background: #9FB8C6 radial-gradient(circle at 50% 38%, #E8EEF2 0 21%, transparent 22%); }
+.id-photo::after { content: ""; position: absolute; left: 18%; right: 18%; bottom: 0; height: 32%; border-radius: 50% 50% 0 0; background: #E8EEF2; }
+.id-lines { position: absolute; left: 38%; right: 8%; top: 32%; display: grid; gap: 9px; }
+.id-back .id-lines { left: 7%; right: 40%; top: 50%; }
+.id-lines i { display: block; height: 5px; border-radius: 3px; background: rgba(11, 29, 43, .28); }
+.id-lines i.short { width: 60%; }
+.id-stripe { position: absolute; left: 0; right: 0; top: 14%; height: 20%; background: #0B1D2B; opacity: .82; }
+.id-code { position: absolute; right: 8%; bottom: 14%; width: 26%; height: 30%; background: repeating-linear-gradient(90deg, #0B1D2B 0 2px, transparent 2px 4px, #0B1D2B 4px 5px, transparent 5px 8px); opacity: .7; }
+.idscan-demo figcaption { font-size: .88rem; color: var(--ink-soft); }
+
+/* Powerful tools: six flagship cards, Hide Personal Info first and highlighted. */
 .power-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
 .power-card {
   position: relative; display: grid; align-content: start; gap: 10px; padding: 26px; border-radius: var(--radius); background: #fff; color: var(--ink);

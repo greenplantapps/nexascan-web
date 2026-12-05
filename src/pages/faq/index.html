@@ -31,7 +31,7 @@
       <h2 class="faq-cat">Scanning and text</h2>
       <details>
         <summary>Does NexaScan use AI, and where does it run?</summary>
-        <div class="answer"><p>Yes, four AI models, and all of them run on your device. The <strong>Nexa Page Model</strong> labels each part of a page (paper, text, handwriting, lines, pictures, creases and stains) for Nexa Renew, Nexa Magic, No Shadow and Remove Handwriting. The <strong>Nexa Watermark Model</strong> helps Remove Watermark find the marks to clean. The <strong>Nexa Redact Model</strong> helps Smart Redact find personal details for you to review. Text recognition uses Apple's Vision framework on iPhone, iPad and Mac, and Google's ML Kit model on Android. All four work on the device and offline, so your pages are never sent anywhere to be processed. Page detection and the other looks use image processing that also runs on your phone.</p></div>
+        <div class="answer"><p>Yes, four AI models, and all of them run on your device. The <strong>Nexa Page Model</strong> labels each part of a page (paper, text, handwriting, lines, pictures, creases and stains) for Nexa Renew, Nexa Magic, No Shadow and Remove Handwriting. The <strong>Nexa Watermark Model</strong> helps Remove Watermark find the marks to clean. The <strong>Nexa Redact Model</strong> helps Hide Personal Info find personal details for you to review. Text recognition uses Apple's Vision framework on iPhone, iPad and Mac, and Google's ML Kit model on Android. All four work on the device and offline, so your pages are never sent anywhere to be processed. Page detection and the other looks use image processing that also runs on your phone.</p></div>
       </details>
       <details>
         <summary>Does it support OCR (text recognition)?</summary>
@@ -46,8 +46,12 @@
         <div class="answer"><p>Yes. Keep scanning to add pages, then reorder, rotate, retake or remove them before you save. Free saves up to 10 pages per document; Pro allows up to 200 pages in one scan.</p></div>
       </details>
       <details>
+        <summary>Can I scan ID cards, passports and receipts?</summary>
+        <div class="answer"><p>Yes. The Scan tools open the camera ready for General ID, ID Card, Driving Licence, Passport, Bank Card, Certificate or Receipt. Cards are lined up in a guide: for an ID card, driving licence or bank card you capture the front, then the back, and both sides are saved together on one A4 page. A passport's photo page and other card-sized documents are saved centred on an A4 page, a certificate at its own shape, and each receipt on a page as long as the receipt. These scan types are part of Pro: on Free you can try every one, and saving asks for Pro, with your pages kept if you choose Not now. On Android, the screen is kept out of screenshots while you scan an identity or payment card.</p></div>
+      </details>
+      <details>
         <summary>Does NexaScan add a watermark to my files?</summary>
-        <div class="answer"><p>No. Your files never carry a NexaScan watermark or logo, on Free or Pro.</p></div>
+        <div class="answer"><p>On Free, PDFs and images you save carry a small "Scanned with NexaScan" badge in the bottom-right corner of each page. Pro saves them without it. Word and Excel files never carry it, and a file you received and share on unchanged is left as it was.</p></div>
       </details>
 
       <h2 class="faq-cat">Files and conversion</h2>
@@ -75,7 +79,7 @@
       </details>
       <details>
         <summary>What does Pro add?</summary>
-        <div class="answer"><p>Pro lifts the Free limits and adds Nexa Magic, Nexa Renew and five more clean-up looks, Remove Watermark and Remove Handwriting, searchable PDFs, the OCR Document Viewer, Word Pro and Excel Pro, Edit PDF with shapes, form marks and a saved signature, watermarks, page numbers, multi-page sheets, one long image, Smart Redact, and password protection. It's a monthly or yearly subscription, through the App Store on iPhone, iPad and Mac, and Google Play on Android. See <a href="{{root}}pricing/">Pricing</a>.</p></div>
+        <div class="answer"><p>Pro lifts the Free limits and adds Nexa Magic, Nexa Renew and five more clean-up looks, Remove Watermark and Remove Handwriting, searchable PDFs, the OCR Document Viewer, Word Pro and Excel Pro, Edit PDF with shapes, form marks and a saved signature, watermarks, page numbers, multi-page sheets, one long image, the ID card, passport and receipt scan types, Hide Personal Info, password protection, and files saved without the "Scanned with NexaScan" badge. It's a monthly or yearly subscription, through the App Store on iPhone, iPad and Mac, and Google Play on Android. See <a href="{{root}}pricing/">Pricing</a>.</p></div>
       </details>
       <details>
         <summary>Does Pro carry over between Android and iPhone?</summary>
@@ -101,14 +105,14 @@
       <h2 class="faq-cat">Redacting and anonymising</h2>
       <details>
         <summary>How do I hide personal details in a PDF or photo before sharing it?</summary>
-        <div class="answer"><p>Open <strong>Smart Redact</strong> (Pro) and pick the file, or scan one. Choose what to look for (names, addresses, phone numbers, emails, dates of birth, card and bank details, passport and ID numbers, and any words of your own), then review what it found: keep anything visible, confirm the items marked "Please check", and draw a box over anything it missed. Choose a box, a label such as [NAME] or a pseudonym such as Person A, and save. You get a new copy; your original is not changed.</p></div>
+        <div class="answer"><p>Open <strong>Hide Personal Info</strong> (Pro; called Hide Personal Info in earlier versions) and pick the file, or scan one. Choose what to look for (names, addresses, phone numbers, emails, dates of birth, card and bank details, passport and ID numbers, and any words of your own), then review what it found: keep anything visible, confirm the items marked "Please check", and draw a box over anything it missed. Choose a box, a label such as [NAME] or a pseudonym such as Person A, and save. You get a new copy; your original is not changed.</p></div>
       </details>
       <details>
         <summary>Is the hidden information really gone?</summary>
         <div class="answer"><p>Yes, on the pages you redact. Those pages are saved as flattened images with the boxes burned in, so the text, pictures and layers under a box are removed, not just covered, and can't be copied back out. Pages with nothing hidden keep their text. Document details such as author and title are removed from the copy.</p></div>
       </details>
       <details>
-        <summary>Does Smart Redact find everything?</summary>
+        <summary>Does Hide Personal Info find everything?</summary>
         <div class="answer"><p>It finds personal details for you to review, and it marks the items it is unsure of, but no tool can promise to catch everything. Always check each page before you share, and draw a box over anything it missed. It reads English, with UK and US formats for numbers, addresses and dates, and it doesn't read handwriting.</p></div>
       </details>
       <details>
